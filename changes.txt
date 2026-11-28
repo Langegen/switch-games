@@ -1,6 +1,21 @@
-=== 2026-11-28 17:18:46 ===
+=== 2026-11-28 21:41:27 ===
 Всего в базе: 7359
+Обновлено: 14
+  ~ Prototype (порт) [NRO][RUS/ENG]
+  ~ Time Shift (порт) [NRO][RUS]
+  ~ Max Payne 2 the Fall of MaxPayne (хоумбрю) [NRO][ENG]
+  ~ Call of Duty: Modern Warfare 2 (порт) [NRO][RUS]
+  ~ Call of Duty Black Ops 1-2 (порты) [NRO][RUS]
+  ~ Sonic Dream Team (хоумбрю) [NRO][RUS/Multi17]
+  ~ The Witcher 2 Assassins of Kings (порт Ведьмак 2: Убийцы королей) [NRO][RUS/ENG]
+  ~ Aurelia (хоумбрю 18+) [NRO][RUS/Multi8]
+  ~ Titan Souls (хоумбрю) [NRO][ENG]
+  ~ Geometry Dash / World / Meltdown / Sub Zero (порты) [NRO][ENG]
+  ~ God of War Collection 1-2 (порты) [NRO][RUS]
+  ~ The Sims 3 (хоумбрю) [NRO][RUS/ENG]
+  ~ Blur (хоумбрю) [NRO][ENG]
+  ~ Jagged Alliance 2 Агония Власти (хоумбрю) [NRO][RUS/ENG]
 Статистика обновлена: 7389 раздач
   * Покрытие базы: 100.4%
-  * Активных сидов: 89822
-  * Всего загрузок: 7861676
+  * Активных сидов: 85667
+  * Всего загрузок: 7863278
