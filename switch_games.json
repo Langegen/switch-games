@@ -1,5 +1,30 @@
 [
     {
+        "title": "Infinity Blade III (хоумбрю) [NRO][RUS]",
+        "size": "2.82 GB",
+        "magnet": "magnet:?xt=urn:btih:ADBA1A1F0BB61B7585A80BD6F05CD43F0FA9311C&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6944911",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6944911",
+        "year": "2013",
+        "genre": "Action RPG, Fighting",
+        "developer": "ChAIR Entertainment и Epic Games",
+        "publisher": "Unknown",
+        "image_format": "NSP",
+        "interface_lang": "Русский [RUS]",
+        "voice_lang": "Английская",
+        "performance": "Да, HOS 22.5.0, Atmosphère 1.11.2",
+        "multiplayer": "Нет",
+        "cover": "https://i6.imageban.ru/out/2026/11/29/8e4299601ad723b5f606b68f8ec036cc.jpg",
+        "screenshots": [
+            "https://i7.imageban.ru/thumbs/2026.11.29/684b31d069d8510d69464d8ba595f905.jpg",
+            "https://i1.imageban.ru/thumbs/2026.11.29/002edf961b19992db831af5af4eda823.jpg",
+            "https://i1.imageban.ru/thumbs/2026.11.29/b8ae1640759a34828157e43fb777cd69.jpg",
+            "https://i3.imageban.ru/thumbs/2026.11.29/6dfe8561961d51c481d6a857c028e0f9.jpg"
+        ],
+        "description": "Ролевой экшен-слэшер заточенный по управление тачем.\nДействие разворачивается в постапокалиптическом мире, где остатки человечества противостоят тирании Бессмертных. Главный герой Сирис (в прошлом Осар) вместе с союзниками пытается остановить Хранителя Тайн (Галата), найти Оружия Бесконечности и освободить Кузнеца. Сюжет написан при участии Брэндона Сандерсона, а всего в игре заявлено 8 локаций и база-Убежище с союзниками и торговцами",
+        "title_id": null
+    },
+    {
         "title": "Time Shift (порт) [NRO][RUS]",
         "size": "4.05 GB",
         "magnet": "magnet:?xt=urn:btih:FB4603E30E971134057C588A9F73292DB9A2F909&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
