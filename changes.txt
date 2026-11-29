@@ -1,22 +1,23 @@
-=== 2026-11-29 05:42:51 ===
+=== 2026-11-29 09:47:34 ===
 Всего в базе: 7359
-Обновлено: 15
+Обновлено: 16
+  ~ Prototype (порт) [NRO][RUS/ENG]
   ~ Time Shift (порт) [NRO][RUS]
   ~ Max Payne 2 the Fall of MaxPayne (хоумбрю) [NRO][ENG]
   ~ Визуальные новеллы на RenPy, 165 шт.: Katawa Shoujo / Saya no Uta / Hatsune Miku
-  ~ Call of Duty: Modern Warfare 2 (порт) [NRO][RUS]
   ~ Call of Duty World at War (порт CoD:WaW) [NRO][RUS]
   ~ Call of Duty Black Ops 1-2 (порты) [NRO][RUS]
   ~ Sonic Dream Team (хоумбрю) [NRO][RUS/Multi17]
-  ~ Mass Effect 2 (порт) [NRO][RUS/ENG]
+  ~ The Witcher 2 Assassins of Kings (порт Ведьмак 2: Убийцы королей) [NRO][RUS/ENG]
   ~ Prototype 2 (порт) [NRO][RUS/ENG]
-  ~ Manhunt (порт) [NRO][RUS]
+  ~ Aurelia (хоумбрю 18+) [NRO][RUS/Multi8]
   ~ Titan Souls (хоумбрю) [NRO][ENG]
+  ~ Geometry Dash / World / Meltdown / Sub Zero (порты) [NRO][ENG]
+  ~ God of War Collection 1-2 (порты) [NRO][RUS]
   ~ Deadpool (хоумбрю) [NRO][RUS]
-  ~ Blur (хоумбрю) [NRO][ENG]
   ~ Jagged Alliance 2 Агония Власти (хоумбрю) [NRO][RUS/ENG]
   ~ Ridge Racer 6 (хоумбрю) + 77 DLC [NRO][ENG]
 Статистика обновлена: 7389 раздач
   * Покрытие базы: 100.4%
-  * Активных сидов: 73913
-  * Всего загрузок: 7864367
+  * Активных сидов: 76270
+  * Всего загрузок: 7865899
