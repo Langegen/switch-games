@@ -1,25 +1,23 @@
-=== 2026-11-29 17:48:13 ===
+=== 2026-11-29 22:11:07 ===
 Всего в базе: 7360
-Добавлено: 1
-  + Infinity Blade III (хоумбрю) [NRO][RUS]
 Обновлено: 16
-  ~ Prototype (порт) [NRO][RUS/ENG]
-  ~ Time Shift (порт) [NRO][RUS]
+  ~ Infinity Blade III (3, хоумбрю) [NRO][RUS]
+  ~ EA Sports FC 27 [NSP][RUS/Multi11]
   ~ Max Payne 2 the Fall of MaxPayne (хоумбрю) [NRO][ENG]
   ~ Визуальные новеллы на RenPy, 165 шт.: Katawa Shoujo / Saya no Uta / Hatsune Miku
   ~ Call of Duty: Modern Warfare 2 (порт) [NRO][RUS]
-  ~ Call of Duty World at War (порт CoD:WaW) [NRO][RUS]
-  ~ Call of Duty Black Ops 1-2 (порты) [NRO][RUS]
-  ~ Sonic Dream Team (хоумбрю) [NRO][RUS/Multi17]
   ~ Mass Effect 2 (порт) [NRO][RUS/ENG]
   ~ Prototype 2 (порт) [NRO][RUS/ENG]
+  ~ Manhunt (порт) [NRO][RUS]
+  ~ Aurelia (хоумбрю 18+) [NRO][RUS/Multi8]
   ~ Metroid Prime 2 Echoes (хоумбрю) [NRO][ENG]
+  ~ Titan Souls (хоумбрю) [NRO][ENG]
   ~ Geometry Dash / World / Meltdown / Sub Zero (порты) [NRO][ENG]
-  ~ Deadpool (хоумбрю) [NRO][RUS]
+  ~ God of War Collection 1-2 (порты) [NRO][RUS]
   ~ The Sims 3 (хоумбрю) [NRO][RUS/ENG]
   ~ Blur (хоумбрю) [NRO][ENG]
   ~ Jagged Alliance 2 Агония Власти (хоумбрю) [NRO][RUS/ENG]
 Статистика обновлена: 7393 раздач
-  * Покрытие базы: 100.5%
-  * Активных сидов: 83237
-  * Всего загрузок: 7868971
+  * Покрытие базы: 100.4%
+  * Активных сидов: 82525
+  * Всего загрузок: 7871971
