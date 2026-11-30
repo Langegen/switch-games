@@ -1,6 +1,9 @@
-=== 2026-11-30 01:39:13 ===
-Всего в базе: 7360
-Обновлено: 19
+=== 2026-11-30 05:02:32 ===
+Всего в базе: 7361
+Добавлено: 1
+  + GRIME II [NSP][RUS/Multi9]
+Обновлено: 22
+  ~ Infinity Blade III (3, хоумбрю) [NRO][RUS]
   ~ Prototype (порт) [NRO][RUS/ENG]
   ~ Time Shift (порт) [NRO][RUS]
   ~ Max Payne 2 the Fall of MaxPayne (хоумбрю) [NRO][ENG]
@@ -12,15 +15,17 @@
   ~ Mass Effect 2 (порт) [NRO][RUS/ENG]
   ~ The Witcher 2 Assassins of Kings (порт Ведьмак 2: Убийцы королей) [NRO][RUS/ENG]
   ~ Prototype 2 (порт) [NRO][RUS/ENG]
+  ~ Manhunt (порт) [NRO][RUS]
   ~ Aurelia (хоумбрю 18+) [NRO][RUS/Multi8]
   ~ Metroid Prime 2 Echoes (хоумбрю) [NRO][ENG]
   ~ Titan Souls (хоумбрю) [NRO][ENG]
   ~ Geometry Dash / World / Meltdown / Sub Zero (порты) [NRO][ENG]
   ~ God of War Collection 1-2 (порты) [NRO][RUS]
   ~ Deadpool (хоумбрю) [NRO][RUS]
+  ~ The Sims 3 (хоумбрю) [NRO][RUS/ENG]
   ~ Blur (хоумбрю) [NRO][ENG]
   ~ Jagged Alliance 2 Агония Власти (хоумбрю) [NRO][RUS/ENG]
-Статистика обновлена: 7393 раздач
-  * Покрытие базы: 100.4%
-  * Активных сидов: 74369
-  * Всего загрузок: 7873587
+Статистика обновлена: 7394 раздач
+  * Покрытие базы: 100.5%
+  * Активных сидов: 70153
+  * Всего загрузок: 7876000
