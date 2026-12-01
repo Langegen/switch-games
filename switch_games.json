@@ -1,5 +1,30 @@
 [
     {
+        "title": "Forza Horizon (Homebrew Port)",
+        "size": "7.51 GB",
+        "magnet": "magnet:?xt=urn:btih:594591FC8E05C98004CDCDCBE642FDEDE8042E1B&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6945685",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6945685",
+        "year": "2012",
+        "genre": "Arcade / Racing",
+        "developer": "Playground Games / Turn 10 Studios (порт: KazekiKitten)",
+        "publisher": "Unknown",
+        "image_format": "NRO",
+        "interface_lang": "Русский (официальный лицензионный перевод Microsoft), Английский [RUS/ENG]",
+        "voice_lang": "русская (официальный дубляж Microsoft), английская",
+        "performance": "Да (на 19.0.1, ultra 2.7)",
+        "multiplayer": "Нет",
+        "cover": "https://i4.imageban.ru/out/2026/12/01/746409089cea3e9fceafc999b493f411.jpg",
+        "screenshots": [
+            "https://i5.imageban.ru/thumbs/2026.12.01/b43a27ba39658e5845f1fed96656b918.jpg",
+            "https://i8.imageban.ru/thumbs/2026.12.01/7427f5b302e4c9c44ecf707683534d07.jpg",
+            "https://i5.imageban.ru/thumbs/2026.12.01/cac8aefaf468164d044df66ea0344374.jpg"
+        ],
+        "description": "Неофициальный нативный порт (FH1-nx) культовой аркадной гонки Forza Horizon с Xbox 360 на Nintendo Switch, созданный методом статической рекомпиляции с собственным графическим рендерером.\nДействие игры разворачивается в штате Колорадо во время масштабного автомобильного фестиваля Horizon. Игроку предстоит пробиться с самого низа рейтинга до звания чемпиона фестиваля, участвуя в уличных гонках, показательных заездах против самолетов и вертолетов, а также исследуя открытый мир с динамической сменой времени суток и обширным автопарком.",
+        "title_id": null,
+        "version": "0.2.0"
+    },
+    {
         "title": "The Wolf Among Us Remastered [NSP][ENG]",
         "size": "9.77 GB",
         "magnet": "magnet:?xt=urn:btih:741C70CB0370436C630A77A1B031E88D4D7EC10B&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
