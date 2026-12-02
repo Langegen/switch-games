@@ -1,28 +1,57 @@
 [
     {
-        "title": "Dead of the Brain (хоумбрю) [NRO] [ENG]",
+        "title": "Two Happy Geese (хоумбрю, демонстрационная версия) [NRO][DEMO][RUS/Multi4]",
+        "size": "110 MB",
+        "magnet": "magnet:?xt=urn:btih:FE63B44C31F33AE9ACE8C62DB9CDAE5B28F488E5&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6945822",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6945822",
+        "year": "2027",
+        "genre": "Platformer, Arcade, Homebrew",
+        "developer": "Kill.dev",
+        "publisher": "Unknown",
+        "image_format": "NSP [DEMO]",
+        "interface_lang": "Русский, Английский [RUS / ENG / Multi 4]",
+        "voice_lang": "не озвучивается",
+        "performance": "Да",
+        "multiplayer": "нет",
+        "cover": "https://i3.imageban.ru/out/2026/12/02/e4a9c5fe63c7c9fb750658213f8d563f.jpg",
+        "screenshots": [
+            "https://i7.imageban.ru/thumbs/2026.12.01/89a29226dbcc7d9c120bad0809bb96f1.jpg",
+            "https://i6.imageban.ru/thumbs/2026.12.01/3d9c86756448453ffd889495afa02a2a.jpg",
+            "https://i3.imageban.ru/thumbs/2026.12.01/0d7d0fe86d58ae7b9c31e0402d1bb351.jpg",
+            "https://i2.imageban.ru/thumbs/2026.12.01/6969bf153b09b3a2860cd16a657fc85b.jpg",
+            "https://i8.imageban.ru/thumbs/2026.12.01/3bbd7dfbafafea63581c3c5afff6c0a8.jpg"
+        ],
+        "description": "Two Happy Geese — двухмерный платформер в ретро-стилистике, вдохновлённый классическими играми 90-х.\nОтправьтесь в приключение в роли гуся, которому предстоит спасти своего брата. Преодолевайте препятствия, исследуйте уровни, используйте различное оружие и противостойте многочисленным врагам.\nДемоверсия включает 8 уровней, около 30 разновидностей врагов, различные виды оружия и поддержку четырёх языков, включая русский.",
+        "title_id": null,
+        "is_demo": true,
+        "version": "1.0.0"
+    },
+    {
+        "title": "Dead of the Brain (хоумбрю) [NRO][ENG]",
         "size": "187.8 MB",
         "magnet": "magnet:?xt=urn:btih:EA555BFAFCB5B5242493FFC4A55FC940D339DF12&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6945843",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6945843",
-        "year": "1992 (2026)",
-        "genre": "Horror / Point and Click",
+        "year": "1992",
+        "genre": "Horror, Point-and-Click, Homebrew",
         "developer": "FairyTale",
         "publisher": "Unknown",
         "image_format": "NRO",
         "interface_lang": "Английский [ENG]",
-        "voice_lang": "Японская",
+        "voice_lang": "японская",
         "performance": "Да (22.5.0)",
         "multiplayer": "Нет",
         "cover": "https://i8.imageban.ru/out/2026/12/01/541481916687e6e81c499d7d0558803c.jpeg",
         "screenshots": [
+            "https://i4.imageban.ru/thumbs/2026.12.01/996de4494868074e55d0022abdda26d9.jpg",
             "https://i3.imageban.ru/thumbs/2026.12.01/2f0ece55a127346d68f09c2ca3ac2e95.jpg",
             "https://i6.imageban.ru/thumbs/2026.12.01/46d63ba646dbada5b9aa23052aba1088.jpg",
-            "https://i7.imageban.ru/thumbs/2026.12.01/30a1b5e9b7a3cb622aa559ce67671324.jpg",
-            "https://i4.imageban.ru/thumbs/2026.12.01/996de4494868074e55d0022abdda26d9.jpg"
+            "https://i7.imageban.ru/thumbs/2026.12.01/30a1b5e9b7a3cb622aa559ce67671324.jpg"
         ],
         "description": "События разворачиваются в небольшом городке Бэй-Сити. Главный герой, молодой человек по имени Коул (Cole), приходит в гости к своему давнему другу — талантливому, но одержимому идеей победы над смертью ученому, доктору Кугеру. Доктор рассказывает о своем величайшем прорыве: ему удалось создать сыворотку, способную воскрешать мертвую плоть.\n\nОднако во время демонстрации эксперимента ситуация выходит из-под контроля. Ожившие мертвецы вырываются на свободу, нападая на людей и стремительно распространяя смертоносную инфекцию. За считанные часы улицы Бэй-Сити заполняются ордами кровожадных зомби. Теперь Коулу предстоит прорваться сквозь оживший кошмар, отыскать и спасти свою девушку Шейлу, а также попытаться остановить катастрофу, пока город не погиб окончательно.",
-        "title_id": null
+        "title_id": null,
+        "version": "1.0.0"
     },
     {
         "title": "Forza Horizon (хоумбрю) [NRO][RUS/ENG]",
