@@ -1,5 +1,41 @@
 [
     {
+        "title": "Mouthwashing [NSZ][RUS/Multi13]",
+        "size": "1.12 GB",
+        "magnet": "magnet:?xt=urn:btih:2158653E1D99A5A477E331280657A92BC91DFD22&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6946184",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6946184",
+        "year": "2026",
+        "genre": "Horror",
+        "developer": "Wrong Organ",
+        "publisher": "Unknown",
+        "image_format": ".NSZ (сжато ~31%, установленный объём 1,62 ГБ)",
+        "interface_lang": "Русский, Английский [RUS / ENG / Multi 12]",
+        "voice_lang": "Английская",
+        "performance": "Да (на 23.5.0, Atmosphere 1.12.2)",
+        "multiplayer": "Нет",
+        "cover": "https://i2.imageban.ru/out/2026/12/02/515c8f9c3000f7be6eee4f2f1afc4eb8.jpg",
+        "screenshots": [
+            "https://i129.fastpic.org/thumb/2026/1202/c7/e7163db643de249ecc7367c6ff3fcdc7.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1202/8c/db4bc8e5f3afb05fcbe837683155418c.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1202/eb/499b025d39b67380e09141e3ff11fdeb.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1202/40/d5f05689d868536dec3421fa673f1e40.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1202/eb/028ccdcefdd4b55f158a2e9e693499eb.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1202/e9/923659e16ea77e98cad490fa2f9c28e9.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1202/fc/3bd016e2bbb2e7fa3561bffece448ffc.jpeg"
+        ],
+        "description": "Пятеро членов экипажа \"Тулпара\" застряли в пустынных просторах космоса, окутанные вечным закатом. Бог не видит этого.\n\n\"Полоскание рта\" - это хоррор-игра от первого лица, в которой рассказывается об умирающем экипаже потерпевшего крушение космического грузового судна.\nКто бы мог подумать, на что способен старый добрый капитан Керли? Думаю, он считал, что смерть его команды рядом с ним - это правильно. Но некоторые люди даже не могут покончить с собой должным образом. Искалеченный, без конечностей и не способный говорить, но живой, Керли теперь во власти команды, которую он обрек на медленную смерть.\nПогрузитесь в безумие\n\nПроследите за жизнью команды, как они переносят голод, изоляцию и друг друга. В любом случае, люди никогда не были вашей сильной стороной.\nШансов на спасение ноль\n\nЧерез шесть месяцев на корабле закончится энергия. Запасы продовольствия закончатся задолго до этого.\nЗахватывающее повествование\n\nБудьте внимательны к своему окружению.\nПсихологические страхи\n\nВаши глаза лгут.\nНеумолимое повествование\n\nНадейся умереть или, ради всего святого, молись, чтобы это сделали все остальные.",
+        "title_id": "0100434022E6A000",
+        "titles": [
+            {
+                "id": "0100434022E6A000",
+                "update_version": 131072
+            }
+        ],
+        "update_version": 131072,
+        "version": "1.0.3"
+    },
+    {
         "title": "Two Happy Geese (хоумбрю, демонстрационная версия) [NRO][DEMO][RUS/Multi4]",
         "size": "110 MB",
         "magnet": "magnet:?xt=urn:btih:FE63B44C31F33AE9ACE8C62DB9CDAE5B28F488E5&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
