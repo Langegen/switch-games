@@ -1,8 +1,7 @@
-=== 2026-12-02 09:03:38 ===
+=== 2026-12-02 13:03:34 ===
 Всего в базе: 7367
-Добавлено: 1
-  + Two Happy Geese (хоумбрю, демонстрационная версия) [NRO][DEMO][RUS/Multi4]
 Обновлено: 25
+  ~ Two Happy Geese (хоумбрю, демонстрационная версия) [NRO][DEMO][RUS/Multi4]
   ~ Dead of the Brain (хоумбрю) [NRO] [ENG]
   ~ Forza Horizon (Homebrew Port)
   ~ HELLBOUND INC [NSP][RUS/Multi10]
@@ -27,8 +26,7 @@
   ~ God of War Collection 1-2 (порты) [NRO][RUS]
   ~ Deadpool (хоумбрю) [NRO][RUS]
   ~ The Sims 3 (хоумбрю) [NRO][RUS/ENG]
-  ~ Blur (хоумбрю) [NRO][ENG]
 Статистика обновлена: 7403 раздач
   * Покрытие базы: 100.5%
-  * Активных сидов: 75817
-  * Всего загрузок: 7891650
+  * Активных сидов: 87996
+  * Всего загрузок: 7893016
