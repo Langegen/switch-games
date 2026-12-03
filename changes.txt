@@ -1,11 +1,9 @@
-=== 2026-12-03 05:04:08 ===
+=== 2026-12-03 09:07:48 ===
 Всего в базе: 7369
-Добавлено: 1
-  + Winx Club - Moonlight Quest [NSZ][RUS/Multi18]
 Обновлено: 25
+  ~ Winx Club Moonlight Quest + DLC [NSZ][RUS/Multi18]
   ~ Two Happy Geese (хоумбрю, демонстрационная версия) [NRO][DEMO][RUS/Multi4]
   ~ Dead of the Brain (хоумбрю) [NRO] [ENG]
-  ~ Forza Horizon (Homebrew Port)
   ~ HELLBOUND INC [NSP][RUS/Multi10]
   ~ GRIME II [NSP][RUS/Multi9]
   ~ Infinity Blade III (3, хоумбрю) [NRO][RUS]
@@ -30,5 +28,5 @@
   ~ The Sims 3 (хоумбрю) [NRO][RUS/ENG]
 Статистика обновлена: 7407 раздач
   * Покрытие базы: 100.5%
-  * Активных сидов: 70938
-  * Всего загрузок: 7897545
+  * Активных сидов: 75630
+  * Всего загрузок: 7898175
