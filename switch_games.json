@@ -1,19 +1,56 @@
 [
     {
+        "title": "Winx Club - Moonlight Quest [NSZ][RUS/Multi18]",
+        "size": "1.93 GB",
+        "magnet": "magnet:?xt=urn:btih:DBDB3A21C1818EE45722A5EEA5504BF808823593&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6946314",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6946314",
+        "year": "2026",
+        "genre": "Action,Adventure",
+        "developer": "Balio Studio SRL",
+        "publisher": "Unknown",
+        "image_format": ".NSZ (сжато ~18%, установленный объём 2,34 ГБ)",
+        "interface_lang": "Русский, Английский [RUS / ENG / Multi 17]",
+        "voice_lang": "Русская",
+        "performance": "Да (на 23.5.0, Atmosphere 1.12.2)",
+        "multiplayer": "Нет",
+        "cover": "https://i2.imageban.ru/out/2026/12/03/f68f08c45ac7345146f02d55c0860e15.jpeg",
+        "screenshots": [
+            "https://i129.fastpic.org/thumb/2026/1203/6f/3e238bfd9fae9278c4d700b2984ac86f.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1203/a2/a56081f175460938699139d6427b17a2.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1203/cd/ef6c92d5c7a93c2d8cf0d2786d6a20cd.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1203/95/dadc65691fab442f2d49b12d86068395.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1203/a4/dd3eda50b0fbeb68d2629dc60760cea4.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1203/b2/1199367595144595a114f238d5685cb2.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1203/7a/24a224163aff39a21508e70ec6e61d7a.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1203/d7/fe5a57d7b0872ff529fb4a6cb79656d7.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1203/3f/272f15631dd7cfec7ab3eb81b399db3f.jpeg"
+        ],
+        "description": "Отправляйтесь в совершенно новое приключение во вселенной Winx Club!\n\nТРАНСФОРМИРУЙТЕСЬ И ВЗЛЕТАЙТЕ\n\nИграйте за Блум, трансформируйтесь по своему желанию и расправьте крылья! Свободно летайте по открытому миру и заново открывайте культовые места оригинального сериала Winx Club, с земли и с неба, в поисках секретов и сюрпризов.\nСОВЕРШЕННО НОВАЯ ИСТОРИЯ\n\nТаинственный Фестиваль 100 Лун пойдет не по плану… Исследуйте, овладейте своими магическими способностями и сражайтесь в эпических битвах, чтобы преодолеть опасности, угрожающие Волшебному Измерению.\nИСПЫТАНИЯ И ИГРОВЫЕ ПЕРСОНАЖИ\n\nРасширьте приключение за пределы основного квеста:\n\n- 32 испытания в 4 режимах игры\n\n- Задания для совместного времяпрепровождения с семьей и друзьями\n\n- 24 игровых персонажа в режиме испытаний, так что вы можете играть за своих любимых героинь из вселенной Winx Club\nПриготовьте свои крылья — совершенно новое волшебное приключение вот-вот начнется.",
+        "title_id": "010052002750A000",
+        "titles": [
+            {
+                "id": "010052002750A000",
+                "update_version": 65536
+            }
+        ],
+        "update_version": 65536
+    },
+    {
         "title": "Mouthwashing [NSZ][RUS/Multi13]",
         "size": "1.12 GB",
         "magnet": "magnet:?xt=urn:btih:2158653E1D99A5A477E331280657A92BC91DFD22&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6946184",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6946184",
         "year": "2026",
-        "genre": "Horror",
+        "genre": "Horror, Adventure",
         "developer": "Wrong Organ",
         "publisher": "Unknown",
         "image_format": ".NSZ (сжато ~31%, установленный объём 1,62 ГБ)",
-        "interface_lang": "Русский, Английский [RUS / ENG / Multi 12]",
-        "voice_lang": "Английская",
+        "interface_lang": "Русский, Английский [RUS / ENG / Multi 13]",
+        "voice_lang": "английская",
         "performance": "Да (на 23.5.0, Atmosphere 1.12.2)",
-        "multiplayer": "Нет",
+        "multiplayer": "гет",
         "cover": "https://i2.imageban.ru/out/2026/12/02/515c8f9c3000f7be6eee4f2f1afc4eb8.jpg",
         "screenshots": [
             "https://i129.fastpic.org/thumb/2026/1202/c7/e7163db643de249ecc7367c6ff3fcdc7.jpeg",
