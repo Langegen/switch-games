@@ -1,6 +1,6 @@
-=== 2026-12-04 05:02:07 ===
+=== 2026-12-04 09:02:03 ===
 Всего в базе: 7369
-Обновлено: 24
+Обновлено: 23
   ~ Call of Duty Modern Warfare 2 (порт CoD:MW2) [NRO][RUS]
   ~ Manhunt (порт) [NRO][RUS]
   ~ Call of Duty Black Ops I-II (порты CoD:BO 1-2) [NRO][RUS]
@@ -24,8 +24,7 @@
   ~ Metroid Prime 2 Echoes (хоумбрю) [NRO][ENG]
   ~ Titan Souls (хоумбрю) [NRO][ENG]
   ~ Geometry Dash / World / Meltdown / Sub Zero (порты) [NRO][ENG]
-  ~ God of War Collection 1-2 (порты) [NRO][RUS]
-Статистика обновлена: 7409 раздач
-  * Покрытие базы: 100.5%
-  * Активных сидов: 78567
-  * Всего загрузок: 7902612
+Статистика обновлена: 7411 раздач
+  * Покрытие базы: 100.6%
+  * Активных сидов: 82799
+  * Всего загрузок: 7903590
