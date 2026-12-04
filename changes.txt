@@ -1,6 +1,10 @@
-=== 2026-12-03 21:01:54 ===
+=== 2026-12-04 01:02:05 ===
 Всего в базе: 7369
 Обновлено: 24
+  ~ Call of Duty Modern Warfare 2 (порт CoD:MW2) [NRO][RUS]
+  ~ Manhunt (порт) [NRO][RUS]
+  ~ Call of Duty Black Ops I-II (порты CoD:BO 1-2) [NRO][RUS]
+  ~ Коллекция Carafe/Wine-NX/Box64/FEX/Autorun-эмуляторов ПК игр для консоли Nintend
   ~ Forza Horizon (хоумбрю) [NRO][RUS/ENG]
   ~ Two Happy Geese (хоумбрю, демонстрационная версия) [NRO][DEMO][RUS/Multi4]
   ~ Dead of the Brain (хоумбрю) [NRO] [ENG]
@@ -11,21 +15,17 @@
   ~ Time Shift (порт) [NRO][RUS]
   ~ Max Payne 2 the Fall of MaxPayne (хоумбрю) [NRO][ENG]
   ~ Визуальные новеллы на RenPy, 165 шт.: Katawa Shoujo / Saya no Uta / Hatsune Miku
-  ~ Call of Duty: Modern Warfare 2 (порт) [NRO][RUS]
   ~ Call of Duty World at War (порт CoD:WaW) [NRO][RUS]
-  ~ Call of Duty Black Ops 1-2 (порты) [NRO][RUS]
   ~ Sonic Dream Team (хоумбрю) [NRO][RUS/Multi17]
   ~ Mass Effect 2 (порт) [NRO][RUS/ENG]
   ~ The Witcher 2 Assassins of Kings (порт Ведьмак 2: Убийцы королей) [NRO][RUS/ENG]
   ~ Prototype 2 (порт) [NRO][RUS/ENG]
-  ~ Manhunt (порт) [NRO][RUS]
   ~ Aurelia (хоумбрю 18+) [NRO][RUS/Multi8]
   ~ Metroid Prime 2 Echoes (хоумбрю) [NRO][ENG]
   ~ Titan Souls (хоумбрю) [NRO][ENG]
   ~ Geometry Dash / World / Meltdown / Sub Zero (порты) [NRO][ENG]
   ~ God of War Collection 1-2 (порты) [NRO][RUS]
-  ~ Deadpool (хоумбрю) [NRO][RUS]
 Статистика обновлена: 7409 раздач
   * Покрытие базы: 100.5%
-  * Активных сидов: 103334
-  * Всего загрузок: 7901248
+  * Активных сидов: 87046
+  * Всего загрузок: 7902085
