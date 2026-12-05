@@ -1,9 +1,9 @@
-=== 2026-12-05 09:02:01 ===
-Всего в базе: 7372
-Обновлено: 24
+=== 2026-12-05 13:01:56 ===
+Всего в базе: 7373
+Добавлено: 1
+  + Grand Theft Auto V (порт GTA 5 с X360) [NSZ][RUS/Multi12]
+Обновлено: 20
   ~ Tekken 6 (порт) [NRO][RUS]
-  ~ Million Depth [NSZ][ENG]
-  ~ Dragon Quest Monsters the Withered World + 20 DLC [NSP][ENG]
   ~ Call of Duty Modern Warfare 2 (порт CoD:MW2) [NRO][RUS]
   ~ Manhunt (порт) [NRO][RUS]
   ~ Call of Duty Black Ops I-II (порты CoD:BO 1-2) [NRO][RUS]
@@ -23,9 +23,7 @@
   ~ Mass Effect 2 (порт) [NRO][RUS/ENG]
   ~ The Witcher 2 Assassins of Kings (порт Ведьмак 2: Убийцы королей) [NRO][RUS/ENG]
   ~ Prototype 2 (порт) [NRO][RUS/ENG]
-  ~ Aurelia (хоумбрю 18+) [NRO][RUS/Multi8]
-  ~ Metroid Prime 2 Echoes (хоумбрю) [NRO][ENG]
-Статистика обновлена: 7417 раздач
+Статистика обновлена: 7419 раздач
   * Покрытие базы: 100.6%
-  * Активных сидов: 85410
-  * Всего загрузок: 7910607
+  * Активных сидов: 97752
+  * Всего загрузок: 7912800

@@ -1,5 +1,32 @@
 [
     {
+        "title": "Grand Theft Auto V (порт GTA 5 с X360) [NSZ][RUS/Multi12]",
+        "size": "14.51 GB",
+        "magnet": "magnet:?xt=urn:btih:E61B6714AAF372125597BE9BFFE58CB484D1AC31&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6947003",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6947003",
+        "year": "2013",
+        "genre": "Action, Adventure, Homebrew",
+        "developer": "Rockstar North",
+        "publisher": "Unknown",
+        "image_format": "NSZ, 15.42 GB",
+        "interface_lang": "Русский, Английский [RUS / ENG / Multi 12]",
+        "voice_lang": "английская",
+        "performance": "Да (23.5.0, Atmosphere 1.12.2)",
+        "multiplayer": "Нет",
+        "cover": "https://i2.imageban.ru/out/2026/12/04/c0d88fa52ae5a68ce87f44fa5cfe59e3.jpg",
+        "screenshots": [
+            "https://i129.fastpic.org/thumb/2026/1205/ff/4c45228b283a38816baf9c48796f5aff.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1205/63/65e54780aeee0a1120890f62cccb3963.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1205/75/23709511dffdfd4834e11e3d1c7d7675.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1205/92/274fddd1fa86891ea151893339669692.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1205/88/04a701364d7f8bbedb8842fef489cb88.jpeg"
+        ],
+        "description": "Grand Theft Auto V (сокр. — GTA V или GTA 5) — компьютерная игра в жанре приключенческого экшена с открытым миром, разработанная компанией Rockstar North и изданная Rockstar Games. Является пятнадцатой по счёту игрой серии Grand Theft Auto и следующей крупной игрой после Grand Theft Auto IV, выпущенной в 2008 году[9]. Изначально Grand Theft Auto V была выпущена для игровых консолей PlayStation 3 и Xbox 360 в 2013 году, в 2014 году переиздана для PlayStation 4 и Xbox One, в 2015 году для Windows и в 2022 году для PlayStation 5 и Xbox Series X/S. В России и СНГ издателем Grand Theft Auto V выступила компания «1С-СофтКлаб».\nДействие игры происходит в вымышленном штате Сан-Андреас, прообразом которого послужила Южная Калифорния. Сюжет в однопользовательском режиме строится вокруг приключений троих грабителей, устраивающих всё более дерзкие ограбления и противостоящих как организованной преступности, так и правоохранительным ведомствам. В процессе игры игрок управляет выбранным персонажем в режиме от первого или от третьего лица; персонаж может свободно передвигаться по обширному миру игры как пешком, так и на автомобилях и других видах транспорта. Особенностью Grand Theft Auto V по сравнению с другими играми серии является возможность переключаться между персонажами в любой момент, как во время выполнения заданий, так и вне их. Многие задания игры связаны с ограблениями и угоном автомобилей; при этом игровой персонаж может участвовать в перестрелках и погонях. Grand Theft Auto Online представляет собой встроенный многопользовательский онлайн-режим, поддерживающий до 30 игроков одновременно — для них предлагаются как кооперативные, так и соревновательные задания.",
+        "title_id": null,
+        "version": "1.0.0"
+    },
+    {
         "title": "Star Vaders (Starvaders) + 2 DLC [NSZ][RUS/Multi10]",
         "size": "580.2 MB",
         "magnet": "magnet:?xt=urn:btih:3158A13529BC5C9045279AE5EAA11E9852C64F79&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
@@ -8304,7 +8331,7 @@
         "image_format": "NSP",
         "interface_lang": "Английский [ENG]",
         "voice_lang": "японская, английская",
-        "performance": "Да (на 23.0.1, Atmosphere 1.12.2)",
+        "performance": "Да (на 22.5.0, Atmosphere 1.12.2)",
         "multiplayer": "нет",
         "cover": "https://i7.imageban.ru/out/2026/09/10/4cbd81031453c6b01f30934d143afd75.png",
         "screenshots": [
