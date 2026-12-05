@@ -1,5 +1,31 @@
 [
     {
+        "title": "Nox + mod. Nathria (Хоумбрю) [NRO][RUS]",
+        "size": "529.2 MB",
+        "magnet": "magnet:?xt=urn:btih:393DF73006E2ABF909540F3D0803265FB44257E5&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6947711",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6947711",
+        "year": "2000",
+        "genre": "Action RPG, Adventure , Homebrew",
+        "developer": "Westwood Studios",
+        "publisher": "Unknown",
+        "image_format": "NSP",
+        "interface_lang": "Русский [RUS]",
+        "voice_lang": "Русская",
+        "performance": "Да, HOS 22.5.0 и Atmosphère 1.11.2",
+        "multiplayer": "Нет",
+        "cover": "https://i3.imageban.ru/out/2026/12/05/060b1030a258a9b76257e6a1a3e53844.jpg",
+        "screenshots": [
+            "https://i7.imageban.ru/thumbs/2026.12.05/e87726f9fcf236fa5368b64bd4469314.jpg",
+            "https://i3.imageban.ru/thumbs/2026.12.05/f0d83b6ffa5c6139cdfec279605923e0.jpg",
+            "https://i6.imageban.ru/thumbs/2026.12.05/e8c730296ccbdf42fb008997694ad6c0.jpg",
+            "https://i8.imageban.ru/thumbs/2026.12.05/823b68df9ef8395593693178833d53e2.jpg"
+        ],
+        "description": "Побеждать силой оружия, подчинять чудовищ или менять ход боя магией — какой путь вы выберете? Обычный землянин Джек Мауэр попадает в Нокс. Этот мир ещё помнит войну с некромантами, но его защитники разобщены, а королева Гекуба готовит возвращение армии мёртвых.\nВоин полагается на тяжёлую броню, мощное оружие и боевые приёмы. Колдун подчиняет животных и монстров, призывает магических существ, отправляет их на охоту или приказывает защищать себя. Маг располагает богатым арсеналом заклинаний и создаёт ловушки, способные выпустить комбинацию чар.\nВыбранный класс определяет начальные испытания, особые задания, доступные локации и концовку. Вас ждут быстрые бои, где меткость, движение и комбинации сил помогут выйти победителем или погубят. Система \nTrueSight скрывает в тени то, чего герой не видит. Раненые враги ищут еду или пытаются спастись, а стрелки держат дистанцию и целятся с упреждением. Используйте окружение для победы. В Ноксе тайники повсюду.",
+        "title_id": null,
+        "version": "0.0.47"
+    },
+    {
         "title": "Grand Theft Auto V (порт GTA 5 с X360) [NSZ][RUS/Multi12]",
         "size": "14.51 GB",
         "magnet": "magnet:?xt=urn:btih:E61B6714AAF372125597BE9BFFE58CB484D1AC31&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
