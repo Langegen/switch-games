@@ -1,6 +1,31 @@
-=== 2026-12-05 05:03:35 ===
+=== 2026-12-05 09:02:01 ===
 Всего в базе: 7372
-Статистика обновлена: 7416 раздач
+Обновлено: 24
+  ~ Tekken 6 (порт) [NRO][RUS]
+  ~ Million Depth [NSZ][ENG]
+  ~ Dragon Quest Monsters the Withered World + 20 DLC [NSP][ENG]
+  ~ Call of Duty Modern Warfare 2 (порт CoD:MW2) [NRO][RUS]
+  ~ Manhunt (порт) [NRO][RUS]
+  ~ Call of Duty Black Ops I-II (порты CoD:BO 1-2) [NRO][RUS]
+  ~ Коллекция Carafe/Wine-NX/Box64/FEX/Autorun-эмуляторов ПК игр для консоли Nintend
+  ~ Forza Horizon (хоумбрю) [NRO][RUS/ENG]
+  ~ Two Happy Geese (хоумбрю, демонстрационная версия) [NRO][DEMO][RUS/Multi4]
+  ~ Dead of the Brain (хоумбрю) [NRO] [ENG]
+  ~ HELLBOUND INC [NSP][RUS/Multi10]
+  ~ GRIME II [NSP][RUS/Multi9]
+  ~ Infinity Blade III (3, хоумбрю) [NRO][RUS]
+  ~ Prototype (порт) [NRO][RUS/ENG]
+  ~ Time Shift (порт) [NRO][RUS]
+  ~ Max Payne 2 the Fall of MaxPayne (хоумбрю) [NRO][ENG]
+  ~ Визуальные новеллы на RenPy, 165 шт.: Katawa Shoujo / Saya no Uta / Hatsune Miku
+  ~ Call of Duty World at War (порт CoD:WaW) [NRO][RUS]
+  ~ Sonic Dream Team (хоумбрю) [NRO][RUS/Multi17]
+  ~ Mass Effect 2 (порт) [NRO][RUS/ENG]
+  ~ The Witcher 2 Assassins of Kings (порт Ведьмак 2: Убийцы королей) [NRO][RUS/ENG]
+  ~ Prototype 2 (порт) [NRO][RUS/ENG]
+  ~ Aurelia (хоумбрю 18+) [NRO][RUS/Multi8]
+  ~ Metroid Prime 2 Echoes (хоумбрю) [NRO][ENG]
+Статистика обновлена: 7417 раздач
   * Покрытие базы: 100.6%
-  * Активных сидов: 66381
-  * Всего загрузок: 7909477
+  * Активных сидов: 85410
+  * Всего загрузок: 7910607
