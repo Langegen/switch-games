@@ -1,6 +1,7 @@
-=== 2026-12-06 17:01:47 ===
+=== 2026-12-06 21:01:52 ===
 Всего в базе: 7374
 Обновлено: 20
+  ~ MIG Switch Game Collection Vol 2: сборник №2 из 300 игр для флеш-картриджа MIG S
   ~ Grand Theft Auto V (порт GTA 5 с X360) [NSZ][RUS/Multi12]
   ~ Nox + mod. Nathria (Хоумбрю) [NRO][RUS]
   ~ Tekken 6 (порт) [NRO][RUS]
@@ -20,8 +21,7 @@
   ~ Визуальные новеллы на RenPy, 165 шт.: Katawa Shoujo / Saya no Uta / Hatsune Miku
   ~ Call of Duty World at War (порт CoD:WaW) [NRO][RUS]
   ~ Sonic Dream Team (хоумбрю) [NRO][RUS/Multi17]
-  ~ Mass Effect 2 (порт) [NRO][RUS/ENG]
 Статистика обновлена: 7422 раздач
   * Покрытие базы: 100.7%
-  * Активных сидов: 110000
-  * Всего загрузок: 7922912
+  * Активных сидов: 103620
+  * Всего загрузок: 7923750
