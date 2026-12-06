@@ -1,6 +1,7 @@
-=== 2026-12-06 09:01:38 ===
+=== 2026-12-06 13:01:39 ===
 Всего в базе: 7374
-Обновлено: 21
+Обновлено: 20
+  ~ Grand Theft Auto V (порт GTA 5 с X360) [NSZ][RUS/Multi12]
   ~ Nox + mod. Nathria (Хоумбрю) [NRO][RUS]
   ~ Tekken 6 (порт) [NRO][RUS]
   ~ Call of Duty Modern Warfare 2 (порт CoD:MW2) [NRO][RUS]
@@ -20,9 +21,7 @@
   ~ Call of Duty World at War (порт CoD:WaW) [NRO][RUS]
   ~ Sonic Dream Team (хоумбрю) [NRO][RUS/Multi17]
   ~ Mass Effect 2 (порт) [NRO][RUS/ENG]
-  ~ The Witcher 2 Assassins of Kings (порт Ведьмак 2: Убийцы королей) [NRO][RUS/ENG]
-  ~ Prototype 2 (порт) [NRO][RUS/ENG]
-Статистика обновлена: 7420 раздач
-  * Покрытие базы: 100.6%
-  * Активных сидов: 89027
-  * Всего загрузок: 7919294
+Статистика обновлена: 7422 раздач
+  * Покрытие базы: 100.7%
+  * Активных сидов: 102228
+  * Всего загрузок: 7920898
