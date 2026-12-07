@@ -1,9 +1,6 @@
-=== 2026-12-07 09:01:43 ===
+=== 2026-12-07 13:01:47 ===
 Всего в базе: 7376
-Добавлено: 2
-  + Mousebusters [NSZ][RUS/Multi13]
-  + SONIC PICO PARK [NSZ][RUS/Multi12]
-Обновлено: 17
+Обновлено: 15
   ~ Grand Theft Auto V (порт GTA 5 с X360) [NSZ][RUS/Multi12]
   ~ Nox + mod. Nathria (Хоумбрю) [NRO][RUS]
   ~ Tekken 6 (порт) [NRO][RUS]
@@ -19,9 +16,7 @@
   ~ Infinity Blade III (3, хоумбрю) [NRO][RUS]
   ~ Prototype (порт) [NRO][RUS/ENG]
   ~ Time Shift (порт) [NRO][RUS]
-  ~ Max Payne 2 the Fall of MaxPayne (хоумбрю) [NRO][ENG]
-  ~ Визуальные новеллы на RenPy, 165 шт.: Katawa Shoujo / Saya no Uta / Hatsune Miku
-Статистика обновлена: 7424 раздач
+Статистика обновлена: 7427 раздач
   * Покрытие базы: 100.7%
-  * Активных сидов: 85220
-  * Всего загрузок: 7926622
+  * Активных сидов: 98436
+  * Всего загрузок: 7927962
