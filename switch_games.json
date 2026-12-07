@@ -9,7 +9,7 @@
         "genre": "Arcade, Platformer, Party",
         "developer": "TECOPARK",
         "publisher": "Unknown",
-        "image_format": ".NSZ (сжато ~54.17%, установленный объём 432 ГБ)",
+        "image_format": ".NSZ (сжато ~54.17%, установленный объём 432 МБ)",
         "interface_lang": "Русский, Английский [RUS / ENG / Multi 11]",
         "voice_lang": "Английская",
         "performance": "Да (на 23.5.0, Atmosphere 1.12.2)",
@@ -45,7 +45,7 @@
         "genre": "Action,Adventure",
         "developer": "Odencat",
         "publisher": "Unknown",
-        "image_format": ".NSZ (сжато ~73.98%, установленный объём 269 ГБ)",
+        "image_format": ".NSZ (сжато ~73.98%, установленный объём 269 МБ)",
         "interface_lang": "Русский, Английский [RUS / ENG / Multi 12]",
         "voice_lang": "Английская",
         "performance": "Да (на 23.5.0, Atmosphere 1.12.2)",
@@ -558,8 +558,8 @@
     },
     {
         "title": "Time Shift (порт) [NRO][RUS]",
-        "size": "4.05 GB",
-        "magnet": "magnet:?xt=urn:btih:FB4603E30E971134057C588A9F73292DB9A2F909&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+        "size": "4.07 GB",
+        "magnet": "magnet:?xt=urn:btih:EC564F73404BEDAF3B0F0F67C21050D4A70CD272&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6943630",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6943630",
         "year": "2007",
@@ -582,7 +582,7 @@
         ],
         "description": "TimeShift — научно-фантастический шутер от первого лица, разработанный студией Saber Interactive и изданный компанией Sierra Entertainment. Действие разворачивается в альтернативной мрачной реальности, которую захватил диктатор доктор Эйден Крон, изменивший ход истории с помощью украденного хронокостюма «Альфа».\nГлавный герой — безымянный учёный в более совершенном квантовом костюме «Бета», который отправляется в прошлое, чтобы остановить Крона и исправить временную линию. Ключевая особенность геймплея — управление временем: игрок может замедлять, полностью останавливать или обращать его вспять, чтобы уклоняться от пуль, обезоруживать врагов и решать головоломки.\nПо данным агрегатора Metacritic игра получила смешанно-положительные отзывы прессы — от 71 до 74 баллов из 100 в зависимости от платформы, при этом критики и игроки особо отметили механику управления временем.",
         "title_id": null,
-        "version": "1.0.0"
+        "version": "Release (p310-notel"
     },
     {
         "title": "Max Payne 2 the Fall of MaxPayne (хоумбрю) [NRO][ENG]",
