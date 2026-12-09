@@ -1,12 +1,87 @@
 [
     {
+        "title": "Aeruta [NSZ][ENG]",
+        "size": "415 MB",
+        "magnet": "magnet:?xt=urn:btih:17234900DBABF22E626F2CF50A61B48D77DAA603&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6949555",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6949555",
+        "year": "2026, декабрь",
+        "genre": "Platformer, Action, Simulator",
+        "developer": "FromDawn Games",
+        "publisher": "Gravity Game Arise Co., Ltd.",
+        "image_format": ".NSZ (сжато ~18%, установленный объём 0.50 ГБ)",
+        "interface_lang": "Английский [ENG]",
+        "voice_lang": "не озвучивается",
+        "performance": "Да (на 23.5.0, Atmosphere 1.12.2)",
+        "multiplayer": "нет",
+        "cover": "https://i6.imageban.ru/out/2026/12/09/991d1b593b3659e57f914cb0be950f25.png",
+        "screenshots": [
+            "https://i129.fastpic.org/thumb/2026/1209/d3/5c4015afeeeaa5fa3a9c1d0e69c011d3.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1209/92/1db7506135a47930a2e894ce3fbded92.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1209/f5/49bbb7c9be2d6ebb5fd4425bcb892ef5.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1209/8d/ab18f664be320e5b9e590a2cc9c5c48d.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1209/8e/b001529edc310a59f30c23ddc0c3c48e.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1209/c9/e9dd7b8e5c498cafbe10a614ac508ac9.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1209/60/acd6902e58013f5e79de8778d8e43a60.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1209/18/18e9f6b52989d9a8f49b2752674fef18.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1209/18/8d40e88c2f7a475b1359b282e77c6b18.jpeg"
+        ],
+        "description": "«Аэрута: Хлебное приключение лисы» — платформенный экшн-симулятор, рассказывающий о Чайе, которая управляет пекарней на заброшенном острове, и отправляется в приключения за ингредиентами, разрабатывая всё новые рецепты хлеба!..\nАромат хлеба, пробуждающий воспоминания... Начнём всё с чистого листа! Прокладывайте себе путь, используя оружие и особые навыки!\nВас ждут разнообразные локации — каждая со своей атмосферой и испытаниями. Местные жители чаще всего выглядят мило, но будьте осторожны — они могут быть опасны.. И находите редкие ингредиенты! Какой хлеб можно из них испечь?\n\nСоздавайте аппетитные сорта хлеба для своей пекарни!",
+        "title_id": "01003F501F012000",
+        "titles": [
+            {
+                "id": "01003F501F012000",
+                "update_version": 0
+            }
+        ],
+        "version": "1.3"
+    },
+    {
+        "title": "Professor Layton and the New World of Steam [NSP][ENG]",
+        "size": "10.58 GB",
+        "magnet": "magnet:?xt=urn:btih:D037DBAEB2558BFF79D63C0AB0680E9E402D06BC&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6949498",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6949498",
+        "year": "2026, декабрь",
+        "genre": "Adventure, Puzzle",
+        "developer": "LEVEL5 Inc., QuizKnock",
+        "publisher": "Level 5",
+        "image_format": "NSP",
+        "interface_lang": "Английский [ENG]",
+        "voice_lang": "японская, английская (Великобритания), английская (США), французская, немецкая, итальянская, испанская, корейская",
+        "performance": "Да (на 23.5.0, Atmosphere 1.12.2)",
+        "multiplayer": "нет",
+        "cover": "https://i4.imageban.ru/out/2026/12/09/2158f3cfa398ed12e4ae9b2a4fb9ff48.png",
+        "screenshots": [
+            "https://i129.fastpic.org/thumb/2026/1209/8f/dd255a0e16a56feb9164508b5971b68f.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1209/e3/3698c293ad3546bacdb5b09b074823e3.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1209/b7/744f6ca4081a63e103558d68755688b7.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1209/6c/a89a38a7c73de58bc940212ea474a36c.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1209/ab/e00a0e7e15d2fbb2a9a496de52cfb1ab.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1209/3d/2b234841561ae5ceba7246e0e80ab73d.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1209/4a/ec0d0c190bc1803a6d922ae720bede4a.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1209/07/d21410b5829edb969a8c7813eefffb07.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1209/d3/18535a0b083a885dbc0300bb1227dfd3.jpeg"
+        ],
+        "description": "Новая история профессора Лейтона в серии приключенческих головоломок, проданной по всему миру тиражом более 20 миллионов копий. Профессор Лейтон и Люк оказываются втянуты в загадочное дело в Паровом Бизоне — удивительном городе изобретателей, функционирующем на паровых технологиях.\nЛейтон и Люк отправляются навстречу новым приключениям в мир паровых технологий.\n\nНовая история про профессора Лейтона из серии приключенческих головоломок, разошедшейся по всему миру тиражом более 20 миллионов копий.\nДействие происходит в Северной Америке под конец эпохи Дикого запада. Это новое приключение приведет вас в Паровой Бизон — удивительный город изобретателей, преобразившийся благодаря быстрому развитию паровых технологий. Но профессор Лейтон и Люк обнаруживают, что в городе происходит нечто загадочное, и устремляются навстречу новому приключению.\n\n\n\nРазгадывайте головоломки и развивайте город! Решая головоломки по мере развития сюжета, вы поможете развитию Парового Бизона. Решайте их, чтобы улучшить строения в городе и наблюдайте за его преображением.\n\n\n\nБольше всего головоломок от QuizKnock в серии! Головоломки для этой новой приключенческой главы разработала QuizKnock — команда, создающая интеллектуальные развлечения, которую возглавляет чемпион викторин Takushi Izawa. Попробуйте по мере развития сюжета решить рекордное число головоломок и раскрыть правду.\n\n\n\nПолностью переработанная система изучения окружения: в этой игре вы сможете насладиться улучшенной системой изучения окружающего вас мира и новыми функциями, такими как быстрое перемещение, а также монетный радар — робот, который помогает находить скрытые монеты-подсказки. И, конечно же, вы можете неспешно изучать улицы Парового Бизона, находить скрытые головоломки и общаться с местными жителями.\n\n\n\nДругие игры серии Layton на Switch.",
+        "title_id": "01007E301AA90000",
+        "titles": [
+            {
+                "id": "01007E301AA90000",
+                "update_version": 65536
+            }
+        ],
+        "update_version": 65536,
+        "version": "1.0.1"
+    },
+    {
         "title": "Yet Another Zombie Survivors [NSZ][RUS/Multi10]",
         "size": "2.9 GB",
         "magnet": "magnet:?xt=urn:btih:02DD9337D0099CD636CE7A8B90AC694FE3BDD363&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6948902",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6948902",
         "year": "2026",
-        "genre": "Action,Arcade,Roguelite",
+        "genre": "Action, Arcade, Roguelite",
         "developer": "Awesome Games Studio sp. z o.o.",
         "publisher": "Unknown",
         "image_format": ".NSZ (сжато ~23,34%, установленный объём 3,77 ГБ)",
@@ -37,7 +112,7 @@
         "version": "1.0.1b"
     },
     {
-        "title": "SONIC PICO PARK [NSZ][RUS/Multi12]",
+        "title": "Sonic Pico Park [NSZ][RUS/Multi11]",
         "size": "234.8 MB",
         "magnet": "magnet:?xt=urn:btih:E488B840CCC84BAB1412B3D2B29A0C323D5A8225&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6948342",
@@ -48,7 +123,7 @@
         "publisher": "Unknown",
         "image_format": ".NSZ (сжато ~45.83%, установленный объём 432 МБ)",
         "interface_lang": "Русский, Английский [RUS / ENG / Multi 11]",
-        "voice_lang": "Английская",
+        "voice_lang": "английская",
         "performance": "Да (на 23.5.0, Atmosphere 1.12.2)",
         "multiplayer": "8х",
         "cover": "https://i7.imageban.ru/out/2026/12/07/432eb9735e547d8bd364feb62b06a8f8.jpg",
@@ -73,13 +148,13 @@
         "version": "1.0.1a"
     },
     {
-        "title": "Mousebusters [NSZ][RUS/Multi13]",
+        "title": "Mousebusters [NSZ][RUS/Multi12]",
         "size": "199.8 MB",
         "magnet": "magnet:?xt=urn:btih:FBDD8EE924B1CB6DE9D98E81ACA3E77DAE34D529&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6948351",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6948351",
         "year": "2026",
-        "genre": "Action,Adventure",
+        "genre": "Action, Adventure",
         "developer": "Odencat",
         "publisher": "Unknown",
         "image_format": ".NSZ (сжато ~26.02%, установленный объём 269 МБ)",
@@ -111,18 +186,18 @@
         "version": "1.0.1"
     },
     {
-        "title": "Nox + mod. Nathria (Хоумбрю) [NRO][RUS]",
+        "title": "Nox + мод Nathria (порт) [NRO][RUS]",
         "size": "529.2 MB",
         "magnet": "magnet:?xt=urn:btih:393DF73006E2ABF909540F3D0803265FB44257E5&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6947711",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6947711",
         "year": "2000",
-        "genre": "Action RPG, Adventure , Homebrew",
+        "genre": "Action RPG, Adventure, Homebrew",
         "developer": "Westwood Studios",
         "publisher": "Unknown",
-        "image_format": "NSP",
+        "image_format": "NRO",
         "interface_lang": "Русский [RUS]",
-        "voice_lang": "Русская",
+        "voice_lang": "русская",
         "performance": "Да, HOS 22.5.0 и Atmosphère 1.11.2",
         "multiplayer": "Нет",
         "cover": "https://i3.imageban.ru/out/2026/12/05/060b1030a258a9b76257e6a1a3e53844.jpg",
@@ -2660,8 +2735,8 @@
     },
     {
         "title": "Mass Effect 2 (порт) [NRO][RUS/ENG]",
-        "size": "16.1 GB",
-        "magnet": "magnet:?xt=urn:btih:7BDCBD7E25A6549DDAE2A00588F11461B132B317&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "size": "16.13 GB",
+        "magnet": "magnet:?xt=urn:btih:5B1930912F320993AE26285F884E1DCDA9F81F57&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6934554",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6934554",
         "year": "2010",
@@ -2684,7 +2759,7 @@
         ],
         "description": "Через два года после того, как командор Шепард отразил вторжение Жнецов, у человечества появился новый враг. На окраинах обитаемого космоса кто-то постепенно уничтожает колонии людей. Чтобы остановить надвигающуюся угрозу, Шепарду предстоит сотрудничать с сетью Цербер - безжалостной организацией, провозглашающей выживание человечества любой ценой. Для выполнения этой ответственной миссии Шепард должен собрать очень сильную команду и принять командование самым мощным космическим кораблем в галактике. Но даже с такими ресурсами большинство считает его затею безнадежной. Командор Шепард должен доказать скептикам, что они ошибались.",
         "title_id": null,
-        "version": "21.11.2026"
+        "version": "08.12.2026"
     },
     {
         "title": "Dead Space (хоумбрю) [NRO][RUS/Multi5]",
