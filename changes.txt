@@ -1,11 +1,10 @@
-=== 2026-12-09 21:01:37 ===
+=== 2026-12-10 01:01:43 ===
 Всего в базе: 7379
-Добавлено: 2
-  + Professor Layton and the New World of Steam [NSP][ENG]
-  + Aeruta [NSZ][ENG]
-Обновлено: 13
+Обновлено: 14
   ~ Mass Effect 2 (порт) [NRO][RUS/ENG]
   ~ Time Shift (порт) [NRO][RUS]
+  ~ Mousebusters [NSZ][RUS/Multi13]
+  ~ SONIC PICO PARK [NSZ][RUS/Multi12]
   ~ Grand Theft Auto V (порт GTA 5 с X360) [NSZ][RUS/Multi12]
   ~ Nox + mod. Nathria (Хоумбрю) [NRO][RUS]
   ~ Tekken 6 (порт) [NRO][RUS]
@@ -16,8 +15,7 @@
   ~ Forza Horizon (хоумбрю) [NRO][RUS/ENG]
   ~ Two Happy Geese (хоумбрю, демонстрационная версия) [NRO][DEMO][RUS/Multi4]
   ~ Dead of the Brain (хоумбрю) [NRO] [ENG]
-  ~ HELLBOUND INC [NSP][RUS/Multi10]
 Статистика обновлена: 7435 раздач
   * Покрытие базы: 100.8%
-  * Активных сидов: 102423
-  * Всего загрузок: 7944634
+  * Активных сидов: 89072
+  * Всего загрузок: 7945842
