@@ -1,5 +1,35 @@
 [
     {
+        "title": "Harry Potter and the Philosopher's Stone (Гарри Поттер и философский камень, порт) [NRO][RUS]",
+        "size": "872.6 MB",
+        "magnet": "magnet:?xt=urn:btih:6321A81C1B57E66265730E78DA6AD548F84D3DD7&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6951720",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6951720",
+        "year": "2001",
+        "genre": "Action, Adventure, Homebrew",
+        "developer": "Argonaut Games",
+        "publisher": "Unknown",
+        "image_format": "NSP",
+        "interface_lang": "Русский [RUS]",
+        "voice_lang": "русская",
+        "performance": "Да",
+        "multiplayer": "нет",
+        "cover": "https://i2.imageban.ru/out/2026/12/12/e33522bc85094c646631095eaa40738c.png",
+        "screenshots": [
+            "https://i8.imageban.ru/thumbs/2026.12.13/0ba1c97487bd9c14f96fd9974df592fe.jpg",
+            "https://i7.imageban.ru/thumbs/2026.12.13/4c53c67ccb80525a3058db09cbeea99e.jpg",
+            "https://i1.imageban.ru/thumbs/2026.12.13/0e35f4fb6021d39ab3314be6eecefb83.jpg"
+        ],
+        "description": "Сюжет игры, аналогично сюжету одноимённой книги или фильма, повествует о том, как одиннадцатилетний мальчик по имени Гарри Поттер попал в школу чародейства и волшебства Хогвартс.\nЛегендарная игра с PSone теперь нативно на Switch.\n\nЭто не статическая рекомпиляция, весь движок и рендер были написаны с нуля на языке C++, никаких легаси MIPS инструкций или кусков архитектуры PS 1",
+        "title_id": "01004850314E0000",
+        "titles": [
+            {
+                "id": "01004850314E0000"
+            }
+        ],
+        "version": "1.0.0"
+    },
+    {
         "title": "Arctic Eggs [NSZ][RUS/Multi13]",
         "size": "658.7 MB",
         "magnet": "magnet:?xt=urn:btih:C9EC3DBEBBDE4B3B03998A11BE2863027983A295&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
