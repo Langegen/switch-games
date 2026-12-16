@@ -1,10 +1,6 @@
-=== 2026-12-16 09:01:45 ===
+=== 2026-12-16 13:01:46 ===
 Всего в базе: 7386
-Добавлено: 3
-  + Donkey Kong Bananza (порт на Switch 1 с Ounce2NX) [NRO][RUS/Multi17]
-  + The Invincible [NSP][RUS/Multi9]
-  + Dome Keeper [NSP][RUS/Multi14]
-Обновлено: 14
+Обновлено: 11
   ~ Harry Potter and the Philosopher's Stone (Гарри Поттер и философский камень, пор
   ~ Петька и Василий Иванович спасают галактику, Судный день (порты Red Comrades Sa
   ~ Prototype 1 & 2 (порт) [NRO][RUS/ENG]
@@ -16,10 +12,7 @@
   ~ SONIC PICO PARK [NSZ][RUS/Multi12]
   ~ Grand Theft Auto V (порт GTA 5 с X360) [NSZ][RUS/Multi12]
   ~ Tekken 6 (порт) [NRO][RUS]
-  ~ Call of Duty Modern Warfare 2 (порт CoD:MW2) [NRO][RUS]
-  ~ Manhunt (порт) [NRO][RUS]
-  ~ Call of Duty Black Ops I-II (порты CoD:BO 1-2) [NRO][RUS]
-Статистика обновлена: 7447 раздач
+Статистика обновлена: 7452 раздач
   * Покрытие базы: 100.9%
-  * Активных сидов: 85275
-  * Всего загрузок: 7989181
+  * Активных сидов: 97792
+  * Всего загрузок: 7990859
