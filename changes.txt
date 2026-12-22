@@ -1,6 +1,7 @@
-=== 2026-12-22 09:01:50 ===
+=== 2026-12-22 13:01:35 ===
 Всего в базе: 7390
-Обновлено: 13
+Обновлено: 14
+  ~ Mewgenics (порт на Switch 1 с Ounce2NX) [NRO][RUS/Multi10]
   ~ Forza Horizon (хоумбрю) [NRO][RUS/ENG]
   ~ Angry Birds Trilogy [NRO][ENG]
   ~ Project Gotham Racing 4 (порт Project Gotham с X360) [NSP][RUS/Multi12]
@@ -16,5 +17,5 @@
   ~ SONIC PICO PARK [NSZ][RUS/Multi12]
 Статистика обновлена: 7460 раздач
   * Покрытие базы: 100.9%
-  * Активных сидов: 84268
-  * Всего загрузок: 8031558
+  * Активных сидов: 95335
+  * Всего загрузок: 8032664
