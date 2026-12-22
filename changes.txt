@@ -1,9 +1,10 @@
-=== 2026-12-22 01:01:54 ===
-Всего в базе: 7389
+=== 2026-12-22 05:01:47 ===
+Всего в базе: 7390
 Добавлено: 1
-  + Angry Birds Trilogy [NRO][ENG]
-Обновлено: 12
+  + Mewgenics (порт на Switch 1 с Ounce2NX) [NSP][RUS/Multi10]
+Обновлено: 13
   ~ Forza Horizon (хоумбрю) [NRO][RUS/ENG]
+  ~ Angry Birds Trilogy [NRO][ENG]
   ~ Project Gotham Racing 4 (порт Project Gotham с X360) [NSP][RUS/Multi12]
   ~ Grand Theft Auto V (порт GTA 5 с X360) [NSZ][RUS/Multi12]
   ~ Tekken 6 (порт) [NRO][RUS]
@@ -17,5 +18,5 @@
   ~ SONIC PICO PARK [NSZ][RUS/Multi12]
 Статистика обновлена: 7460 раздач
   * Покрытие базы: 101.0%
-  * Активных сидов: 90265
-  * Всего загрузок: 8030048
+  * Активных сидов: 81733
+  * Всего загрузок: 8030528
