@@ -1,9 +1,11 @@
-=== 2026-12-21 21:02:10 ===
-Всего в базе: 7388
+=== 2026-12-22 01:01:54 ===
+Всего в базе: 7389
+Добавлено: 1
+  + Angry Birds Trilogy [NRO][ENG]
 Обновлено: 12
+  ~ Forza Horizon (хоумбрю) [NRO][RUS/ENG]
   ~ Project Gotham Racing 4 (порт Project Gotham с X360) [NSP][RUS/Multi12]
   ~ Grand Theft Auto V (порт GTA 5 с X360) [NSZ][RUS/Multi12]
-  ~ Forza Horizon (хоумбрю) [NRO][RUS/ENG]
   ~ Tekken 6 (порт) [NRO][RUS]
   ~ Петька и Василий Иванович спасают галактику, Судный день (порты Red Comrades Sa
   ~ Prototype 1 & 2 (порт) [NRO][RUS/ENG]
@@ -13,7 +15,7 @@
   ~ Time Shift (порт) [NRO][RUS]
   ~ Mousebusters [NSZ][RUS/Multi13]
   ~ SONIC PICO PARK [NSZ][RUS/Multi12]
-Статистика обновлена: 7459 раздач
+Статистика обновлена: 7460 раздач
   * Покрытие базы: 101.0%
-  * Активных сидов: 105601
-  * Всего загрузок: 8029250
+  * Активных сидов: 90265
+  * Всего загрузок: 8030048

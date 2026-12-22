@@ -1,5 +1,32 @@
 [
     {
+        "title": "Angry Birds Trilogy [NRO][ENG]",
+        "size": "1.27 GB",
+        "magnet": "magnet:?xt=urn:btih:706F7FDDE09B00A07DDD76D9DC999C9C73735615&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6956003",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6956003",
+        "year": "2012",
+        "genre": "Puzzle, Homebrew",
+        "developer": "Rovio Entertainment",
+        "publisher": "Unknown",
+        "image_format": "NRO",
+        "interface_lang": "Английский [ENG]",
+        "voice_lang": "Unknown",
+        "performance": "Да (на 23.5.0, Atmosphere 1.12.2)",
+        "multiplayer": "Нет",
+        "cover": "https://i129.fastpic.org/big/2026/1222/b7/75cb941189662f9bba703fb1d026a2b7.png",
+        "screenshots": [
+            "https://i129.fastpic.org/thumb/2026/1222/a9/a1b8bc743f945e3f4ed3c98162608fa9.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1222/19/9699fc1fd098e28e5624848b1f6d3719.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1222/1e/0117f96e7dda20711cf43d855a90461e.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1222/40/8dbea7319d0d5b88d805105e741ff040.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1222/4f/37929645cd04efd954b212785f0f794f.jpeg"
+        ],
+        "description": "Angry Birds Trilogy — сборник компьютерных игр в жанре физической головоломки, разработанный Rovio Entertainment и выпущенный компанией Activision в 2012 году. В состав сборника входят три игры серии — Angry Birds, Angry Birds Seasons и Angry Birds Rio. Издание отличается улучшенной графикой, дополнительными уровнями и адаптированным для игровых консолей управлением. Основу игрового процесса составляет запуск птиц из рогатки для разрушения различных конструкций и уничтожения противников.",
+        "title_id": null,
+        "version": "1.0"
+    },
+    {
         "title": "Project Gotham Racing 4 (порт Project Gotham с X360) [NSP][RUS/Multi12]",
         "size": "5.21 GB",
         "magnet": "magnet:?xt=urn:btih:B942114BC06C6E01434AB10BCE08F1F17A0FC9BA&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
@@ -798,8 +825,8 @@
     },
     {
         "title": "Forza Horizon (хоумбрю) [NRO][RUS/ENG]",
-        "size": "7.51 GB",
-        "magnet": "magnet:?xt=urn:btih:36200E1BF337FA775FA3DF78A7A190C70774F6F0&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "size": "7.53 GB",
+        "magnet": "magnet:?xt=urn:btih:6CEE73B4871BA0D3675A277BA7B61C63209F2AF5&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6945685",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6945685",
         "year": "2012",
@@ -819,7 +846,7 @@
         ],
         "description": "Неофициальный нативный порт (FH1-nx) культовой аркадной гонки Forza Horizon с Xbox 360 на Nintendo Switch, созданный методом статической рекомпиляции с собственным графическим рендерером.\nДействие игры разворачивается в штате Колорадо во время масштабного автомобильного фестиваля Horizon. Игроку предстоит пробиться с самого низа рейтинга до звания чемпиона фестиваля, участвуя в уличных гонках, показательных заездах против самолетов и вертолетов, а также исследуя открытый мир с динамической сменой времени суток и обширным автопарком.",
         "title_id": null,
-        "version": "0.2.1"
+        "version": "0.3.0"
     },
     {
         "title": "The Wolf Among Us Remastered [NSP][ENG]",
