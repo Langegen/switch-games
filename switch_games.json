@@ -1,5 +1,56 @@
 [
     {
+        "title": "Fallout New Vegas (Xbox 360 порт) Rus",
+        "size": "6.76 GB",
+        "magnet": "magnet:?xt=urn:btih:BD122BB7AFC30A1F7EF5148388AA375F8D54E190&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6955374",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6955374",
+        "year": "2010",
+        "genre": "Action/RPG",
+        "developer": "Obsidian Entertainment",
+        "publisher": "Unknown",
+        "image_format": "Версия игры:",
+        "interface_lang": "Русский [RUS]",
+        "voice_lang": "Английская",
+        "performance": "Да",
+        "multiplayer": "Нет",
+        "cover": "https://i5.imageban.ru/out/2026/12/20/18bf57026d6a8fc89e1e1aa7a89fd14c.jpg",
+        "screenshots": [
+            "https://i1.imageban.ru/thumbs/2026.12.20/dfdddd2dc9ef43d0c97b1c78d257f53a.jpg",
+            "https://i1.imageban.ru/thumbs/2026.12.20/aa8075c2284c8bf15163c8067c1183bf.jpg",
+            "https://i3.imageban.ru/thumbs/2026.12.20/802c6a6acbc0395076dc4a729504222c.jpg"
+        ],
+        "description": "Неофициальный нативный порт (FNV-NX v 1.3.) Fallout: New Vegas с Xbox 360 на Nintendo Switch, созданный методом статической рекомпиляции с собственным графическим рендерером.\n\nFallout: New Vegas (дословно — «Новый Вегас») — компьютерная ролевая игра с открытым миром, разработанная американской компанией Obsidian Entertainment и выпущенная Bethesda Softworks в 2010 году для Microsoft Windows, PlayStation 3 и Xbox 360. В России игра была выпущена компанией 1С. Игра входит в серию и является каноном вселенной Fallout. В 2010—2012 годах вышел ряд переизданий и загружаемых дополнений.",
+        "title_id": null
+    },
+    {
+        "title": "The Amazing Spider-Man (хоумбрю re tasm-nx) [NRO][RUS]",
+        "size": "6.56 GB",
+        "magnet": "magnet:?xt=urn:btih:ABD800F67FF3133223E52CF49AF666FD136224CF&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6956787",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6956787",
+        "year": "2012",
+        "genre": "Open world action-adventure",
+        "developer": "Beenox",
+        "publisher": "Unknown",
+        "image_format": "NRO",
+        "interface_lang": "Русский [RUS]",
+        "voice_lang": "Русская",
+        "performance": "Да",
+        "multiplayer": "Нет",
+        "cover": "https://i2.imageban.ru/out/2026/12/24/efed7d448cd657fbd1a70a777864c410.jpg",
+        "screenshots": [
+            "https://i8.imageban.ru/thumbs/2026.12.23/521be39f2b328ae176e4b11b2ec65bbd.jpg",
+            "https://i1.imageban.ru/thumbs/2026.12.23/e94c35df4cbad262ad3494bf7b28923a.jpg",
+            "https://i5.imageban.ru/thumbs/2026.12.23/a3dadb651b06a1a10c9455e01b2b915a.jpg",
+            "https://i1.imageban.ru/thumbs/2026.12.23/551ba00f4b4aad3e8ce29d9d9ab7b035.jpg",
+            "https://i4.imageban.ru/thumbs/2026.12.23/f26569d69678f942579421f66368a702.jpg"
+        ],
+        "description": "Спустя месяцы после событий фильма в лаборатории «Оскорпа» вырываются генетические гибриды, и Манхэттен охватывает вирус: Человеку-пауку нужно спасти Гвен и остановить эпидемию.",
+        "title_id": null,
+        "version": "1.0.0"
+    },
+    {
         "title": "Mewgenics (порт на Switch 1 с Ounce2NX) [NRO][RUS/Multi10]",
         "size": "5.14 GB",
         "magnet": "magnet:?xt=urn:btih:F974DEB4A90716D0F326FF77D9C688A886E617EB&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
