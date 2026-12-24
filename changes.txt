@@ -1,6 +1,6 @@
-=== 2026-12-24 13:01:33 ===
+=== 2026-12-24 17:01:46 ===
 Всего в базе: 7390
-Обновлено: 11
+Обновлено: 10
   ~ Mewgenics (порт на Switch 1 с Ounce2NX) [NRO][RUS/Multi10]
   ~ Forza Horizon (хоумбрю) [NRO][RUS/ENG]
   ~ Angry Birds Trilogy [NRO][ENG]
@@ -11,8 +11,7 @@
   ~ Prototype 1 & 2 (порт) [NRO][RUS/ENG]
   ~ Nox + мод Nathria (порт) [NRO][RUS/ENG]
   ~ Mercenaries 2 World in Flames (порт) [NRO][RUS/ENG]
-  ~ Mass Effect 2 (порт) [NRO][RUS/ENG]
 Статистика обновлена: 7476 раздач
   * Покрытие базы: 101.2%
-  * Активных сидов: 95448
-  * Всего загрузок: 8047487
+  * Активных сидов: 104613
+  * Всего загрузок: 8049380
