@@ -1,8 +1,7 @@
-=== 2026-12-25 01:01:42 ===
+=== 2026-12-25 05:01:50 ===
 Всего в базе: 7393
-Добавлено: 1
-  + Batman: Arkham Origins (порт) [NRO][RUS/ENG]
-Обновлено: 11
+Обновлено: 12
+  ~ Batman: Arkham Origins (порт) [NRO][RUS/ENG]
   ~ The Amazing Spider-Man (хоумбрю re tasm-nx) [NRO][RUS]
   ~ Mewgenics (порт на Switch 1 с Ounce2NX) [NRO][RUS/Multi10]
   ~ Forza Horizon (хоумбрю) [NRO][RUS/ENG]
@@ -15,6 +14,6 @@
   ~ Nox + мод Nathria (порт) [NRO][RUS/ENG]
   ~ Mercenaries 2 World in Flames (порт) [NRO][RUS/ENG]
 Статистика обновлена: 7478 раздач
-  * Покрытие базы: 101.2%
-  * Активных сидов: 84525
-  * Всего загрузок: 8052194
+  * Покрытие базы: 101.1%
+  * Активных сидов: 80351
+  * Всего загрузок: 8052680
