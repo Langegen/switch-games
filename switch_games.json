@@ -945,7 +945,7 @@
         "interface_lang": "Русский (официальный лицензионный перевод Microsoft), Английский [RUS/ENG]",
         "voice_lang": "русская (официальный дубляж Microsoft), английская",
         "performance": "Да (на 19.0.1, ultra 2.7)",
-        "multiplayer": "нет",
+        "multiplayer": "да",
         "cover": "https://i1.imageban.ru/out/2026/12/19/532624e4895326728c10fce8c0c44744.png",
         "screenshots": [
             "https://i5.imageban.ru/thumbs/2026.12.01/b43a27ba39658e5845f1fed96656b918.jpg",
