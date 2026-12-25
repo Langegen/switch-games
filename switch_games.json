@@ -1,5 +1,34 @@
 [
     {
+        "title": "Batman: Arkham Origins (порт) [NRO][RUS/ENG]",
+        "size": "8.34 GB",
+        "magnet": "magnet:?xt=urn:btih:2382C5DE01CB513E037C3DAAF65042FC983F273A&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6957359",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6957359",
+        "year": "2013",
+        "genre": "Action / 3D / 3rd Person / Stealth / Homebrew",
+        "developer": "WB Games Montreal",
+        "publisher": "Unknown",
+        "image_format": "NRO",
+        "interface_lang": "Русско-Английский [RUS/ENG]",
+        "voice_lang": "Английская",
+        "performance": "Да (на 23.6.0, Atmosphere 1.12.3)",
+        "multiplayer": "Нет",
+        "cover": "https://i1.imageban.ru/out/2026/12/24/d80653804cd6a802f21c87845a6cadd3.png",
+        "screenshots": [
+            "https://i129.fastpic.org/thumb/2026/1224/a5/e7d00ff13fa8f5e670960e0e30c625a5.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1224/0d/bc1eabe81d2c882870026bc2d26d6c0d.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1224/9c/c03259e359a5d4f6631fd4814206ef9c.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1224/54/81412acf9bce4ec0495b8fed76096154.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1224/b7/164a85e19c4709112263eb7f684406b7.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1224/e7/c5e1c160e45440f779f4656309806ee7.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1224/09/09aaf53785ccc669e173ec3a379bcb09.jpeg"
+        ],
+        "description": "«Batman: Arkham Origins» – третий выпуск знаменитой серии Batman: Arkham. Вам вновь предстоит отправиться в мрачный Готэм. Однако на этот раз вы сможете принять участие в событиях, предвосхитивших Batman: Arkham Asylum и «Batman: Arkham City». Действие игры разворачивается за несколько лет до печально известного бунта. Бэтмен только начинает карьеру тайного борца с преступностью, он молод и неопытен, и ему лишь предстоит стать тем Темным Рыцарем, которого мы знаем.",
+        "title_id": null,
+        "version": "beta 0.5 от 23.12.26"
+    },
+    {
         "title": "Fallout New Vegas (Xbox 360 порт) Rus",
         "size": "6.76 GB",
         "magnet": "magnet:?xt=urn:btih:BD122BB7AFC30A1F7EF5148388AA375F8D54E190&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
