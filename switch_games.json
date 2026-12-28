@@ -1,5 +1,36 @@
 [
     {
+        "title": "Mafia II (2) (порт) [NRO][RUS]",
+        "size": "8.03 GB",
+        "magnet": "magnet:?xt=urn:btih:99C563A60E594BE4B0FD370B4AE6862122F7E296&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6959485",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6959485",
+        "year": "2010",
+        "genre": "Action, Homebrew",
+        "developer": "2K Czech",
+        "publisher": "Unknown",
+        "image_format": "NRO",
+        "interface_lang": "Русский [RUS]",
+        "voice_lang": "Русская [RUS]",
+        "performance": "Да (на 23.6.0, Atmosphere 1.12.3)",
+        "multiplayer": "Нет",
+        "cover": "https://i129.fastpic.org/big/2026/1228/1d/46297f001cf61ed12553488ba2d5cb1d.png",
+        "screenshots": [
+            "https://i129.fastpic.org/thumb/2026/1228/0e/058e018b29bca67b219d15a3a08d030e.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1228/4a/00770491edb4aaf3ee53c0ecec578f4a.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1228/5a/690e93fc8bba394427bfd5ffbf9be55a.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1228/2c/781c9b6e56e9cb44454d9d1cfffd1e2c.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1228/e3/3a89f7a69cdf81526dceca0d62ee26e3.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1228/70/1cc8f67838d62badb9e55556f82d6c70.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1228/d8/952360e3f10fe54cd307fdff3b2cbdd8.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1228/68/2cd16bfa0b6a2c9660d6ebadd4a42068.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1228/1b/5849f7b980e523a76c468375104ccf1b.jpeg"
+        ],
+        "description": "«Мафия» бессмертна: долгожданное продолжение знаменитой гангстерской саги от создателей оригинальной игры — новое погружение в беспощадный и интригующий мир, сулящий множество острых ощущений.Главный герой новой истории — Вито, сын итальянского иммигранта, выросший в нищете и бесправии. С детских лет он усвоил, что мафия — единственный путь к богатству и уважению для человека его положения, и, не желая влачить жалкое, полное лишений, как у отца, существование, решил стать гангстером.Преступная карьера Вито и его закадычного друга Джо начинается с мелких краж и угона автомобилей, однако же довольно быстро они поднимутся на более высокие ступени криминальной лестницы. Тут-то и окажется, что реальная жизнь крутых парней не столь безоблачна, какой она представлялась в мальчишеских мечтах.\n\nВ сборку уже включены DLC.",
+        "title_id": null,
+        "version": "0.2.0"
+    },
+    {
         "title": "The Last of Us Remastered (хоумбрю) [NRO][RUS/Multi3]",
         "size": "20.09 GB",
         "magnet": "magnet:?xt=urn:btih:9F0188269A523ED8D470C49371A851D457FE92EE&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
