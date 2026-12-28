@@ -1,5 +1,35 @@
 [
     {
+        "title": "The Last of Us Remastered (хоумбрю) [NRO][RUS/Multi3]",
+        "size": "20.09 GB",
+        "magnet": "magnet:?xt=urn:btih:765CD4617E82DE7F7D337F408DFDEF80BBD0FB61&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6959224",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6959224",
+        "year": "2014",
+        "genre": "Survival, Action, Adventure",
+        "developer": "Naughty Dog",
+        "publisher": "Unknown",
+        "image_format": "NRO",
+        "interface_lang": "Русский, Английский, Польский",
+        "voice_lang": "Русский, Английский",
+        "performance": "Да (на 23.5.0, Atmosphere 1.12.2)",
+        "multiplayer": "Нет",
+        "cover": "https://i129.fastpic.org/big/2026/1228/a3/47d301b973ac19ab1d48494d81dbf2a3.png",
+        "screenshots": [
+            "https://i129.fastpic.org/thumb/2026/1228/12/51daac919cc49ae4742be8452725f512.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1228/5e/2116ac3b500d1633dbf8f230b09fde5e.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1228/6f/9aa848c657cd31dc4213adbd495d9e6f.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1228/fc/58bd41c638e75562474cdb93c4ff34fc.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1228/b9/b225de4f55da97e6b00830c7eb37f8b9.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1228/4a/3a28b912e11d8a13430dc691c4518c4a.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1228/a5/79b4d34ef2b8751a57222f67886a7da5.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1228/22/7751c21db86db785739d1597f6e59e22.jpeg"
+        ],
+        "description": "The Last of Us Remastered (рус. «Одни из нас. Обновлённая версия») — компьютерная игра в жанре приключенческого боевика с элементами survival horror, разработанная студией Naughty Dog и выпущенная Sony Computer Entertainment в 2014 году. Представляет собой обновлённую версию оригинальной игры 2013 года с улучшенной графикой, повышенной частотой кадров и дополнительным контентом, включая сюжетное дополнение Left Behind (Оставшиеся Позади). Действие игры разворачивается в постапокалиптических США, где контрабандист Джоэл должен сопроводить девочку Элли через страну, охваченную эпидемией грибковой инфекции.",
+        "title_id": null,
+        "version": "1.11"
+    },
+    {
         "title": "Batman: Arkham Origins (порт) [NRO][RUS/ENG]",
         "size": "8.34 GB",
         "magnet": "magnet:?xt=urn:btih:2382C5DE01CB513E037C3DAAF65042FC983F273A&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
