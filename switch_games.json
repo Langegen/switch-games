@@ -1,5 +1,36 @@
 [
     {
+        "title": "Persona 3 Reload (порт) [NRO][RUS/ENG]",
+        "size": "21.91 GB",
+        "magnet": "magnet:?xt=urn:btih:13507708EB937D1451EEC870F1A54CD2D3B44617&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6959822",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6959822",
+        "year": "2024",
+        "genre": "Role-Playing, Homebrew",
+        "developer": "P-Studio",
+        "publisher": "Unknown",
+        "image_format": "NSP",
+        "interface_lang": "Русский, Английский [RUS/ENG]",
+        "voice_lang": "Английская, Японская [ENG/JPN]",
+        "performance": "Да (на 23.6.0, Atmosphere 1.12.3)",
+        "multiplayer": "Нет",
+        "cover": "https://i129.fastpic.org/big/2026/1229/19/5474d6307b4d182e335ac35b3495de19.png",
+        "screenshots": [
+            "https://i129.fastpic.org/thumb/2026/1229/70/d995f085a85c393e5b759d62eeb7dd70.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1229/f8/308438f7d595109c4108f1af8f1dbaf8.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1229/46/f4b7ef202d2ef56b58cd29b68232ed46.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1229/f3/ef29615255afca092d6d721242cb16f3.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1229/13/8621033581b95bc2b936e1635db53c13.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1229/b5/6db3be564681b0d839dd9319809317b5.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1229/a9/2e1ffd7a1dc80771464cac72c8f108a9.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1229/f1/a2c40f8e10942c4c479fe1302b68a6f1.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1229/92/eb3310d32b06e3425f0033820eebf492.jpeg"
+        ],
+        "description": "Описание: Новая школа, новые друзья и неожиданное попадание в новую реальность, которая доступна в течение одного часа «между сегодня и завтра». Обретите невероятную силу и раскройте тайны Темного часа, сражайтесь за своих друзей и навсегда оставьте след в их памяти.",
+        "title_id": null,
+        "version": "7.31.0"
+    },
+    {
         "title": "Demon's Souls (хоумбрю demons-souls-nx) [NRO][RUS]",
         "size": "8.19 GB",
         "magnet": "magnet:?xt=urn:btih:BCBADB3E3532F02E5833383BC21F26BC523F571A&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
