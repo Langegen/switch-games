@@ -1,8 +1,9 @@
-=== 2026-12-28 21:01:43 ===
+=== 2026-12-29 01:01:48 ===
 Всего в базе: 7395
-Добавлено: 1
-  + Mafia II (2) (порт) [NRO][RUS]
-Обновлено: 10
+Обновлено: 12
+  ~ Mafia II (2) (порт) [NRO][RUS]
+  ~ Prototype 1 & 2 (порт) [NRO][RUS/ENG]
+  ~ Call of Duty Black Ops I-II (порты CoD:BO 1-2) [NRO][RUS]
   ~ The Last of Us Remastered (хоумбрю) [NRO][RUS/Multi3]
   ~ Forza Horizon (хоумбрю) [NRO][RUS/ENG]
   ~ Batman: Arkham Origins (порт) [NRO][RUS/ENG]
@@ -12,8 +13,7 @@
   ~ Project Gotham Racing 4 (порт Project Gotham с X360) [NSP][RUS/Multi12]
   ~ Grand Theft Auto V (порт GTA 5 с X360) [NSZ][RUS/Multi12]
   ~ Tekken 6 (порт) [NRO][RUS]
-  ~ Петька и Василий Иванович спасают галактику, Судный день (порты Red Comrades Sa
 Статистика обновлена: 7492 раздач
   * Покрытие базы: 101.3%
-  * Активных сидов: 107224
-  * Всего загрузок: 8083314
+  * Активных сидов: 91965
+  * Всего загрузок: 8084625
