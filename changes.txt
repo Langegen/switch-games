@@ -1,20 +1,9 @@
-=== 2026-12-30 01:01:41 ===
+=== 2026-12-30 05:35:01 ===
 Всего в базе: 7398
-Обновлено: 13
-  ~ Persona 3 Reload (порт) [NRO][RUS/ENG]
-  ~ Mafia II (2) (порт) [NRO][RUS]
-  ~ Prototype 1 & 2 (порт) [NRO][RUS/ENG]
-  ~ Call of Duty Black Ops I-II (порты CoD:BO 1-2) [NRO][RUS]
-  ~ The Last of Us Remastered (хоумбрю) [NRO][RUS/Multi3]
-  ~ Forza Horizon (хоумбрю) [NRO][RUS/ENG]
+Обновлено: 2
   ~ Batman: Arkham Origins (порт) [NRO][RUS/ENG]
   ~ The Amazing Spider-Man (хоумбрю re tasm-nx) [NRO][RUS]
-  ~ Mewgenics (порт на Switch 1 с Ounce2NX) [NRO][RUS/Multi10]
-  ~ Angry Birds Trilogy [NRO][ENG]
-  ~ Project Gotham Racing 4 (порт Project Gotham с X360) [NSP][RUS/Multi12]
-  ~ Grand Theft Auto V (порт GTA 5 с X360) [NSZ][RUS/Multi12]
-  ~ Tekken 6 (порт) [NRO][RUS]
 Статистика обновлена: 7494 раздач
   * Покрытие базы: 101.3%
-  * Активных сидов: 91509
-  * Всего загрузок: 8093391
+  * Активных сидов: 83779
+  * Всего загрузок: 8094029
