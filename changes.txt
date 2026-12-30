@@ -1,8 +1,7 @@
-=== 2026-12-29 21:04:15 ===
+=== 2026-12-30 01:01:41 ===
 Всего в базе: 7398
-Добавлено: 1
-  + Persona 3 Reload (порт) [NRO][RUS/ENG]
-Обновлено: 12
+Обновлено: 13
+  ~ Persona 3 Reload (порт) [NRO][RUS/ENG]
   ~ Mafia II (2) (порт) [NRO][RUS]
   ~ Prototype 1 & 2 (порт) [NRO][RUS/ENG]
   ~ Call of Duty Black Ops I-II (порты CoD:BO 1-2) [NRO][RUS]
@@ -15,7 +14,7 @@
   ~ Project Gotham Racing 4 (порт Project Gotham с X360) [NSP][RUS/Multi12]
   ~ Grand Theft Auto V (порт GTA 5 с X360) [NSZ][RUS/Multi12]
   ~ Tekken 6 (порт) [NRO][RUS]
-Статистика обновлена: 7493 раздач
+Статистика обновлена: 7494 раздач
   * Покрытие базы: 101.3%
-  * Активных сидов: 107300
-  * Всего загрузок: 8092362
+  * Активных сидов: 91509
+  * Всего загрузок: 8093391
